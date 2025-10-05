@@ -1,0 +1,81 @@
+event_id,event_name,date,city,program_type,free_food,attendees_total,attendees_13_17,attendees_18_24,male,female,first_timer_count,survey_satisfaction,duration_hours,budget_usd
+1003,College Apps & FAFSA Night,2024-01-09,Arlington,College Readiness,0,119,42,77,53,66,30,4.6,3.0,639
+1046,Careers in Focus Panel,2024-01-17,Fort Worth,Career Panel,1,105,46,59,62,43,43,3.7,1.5,556
+1004,College Apps & FAFSA Night,2024-01-23,Dallas,College Readiness,1,103,50,53,45,58,45,3.2,2.0,268
+1031,College Apps & FAFSA Night,2024-01-31,Fort Worth,College Readiness,0,76,26,50,44,32,24,5.0,3.0,499
+1025,Careers in Focus Panel,2024-02-15,Dallas,Career Panel,1,108,38,70,55,53,33,3.6,2.0,674
+1032,Youth Sports & Wellness Day,2024-02-15,Dallas,Sports Day,1,102,45,57,53,49,32,4.5,2.5,583
+1071,STEM & Tech Exploration,2024-02-19,Fort Worth,STEM Workshop,1,96,36,60,42,54,23,4.4,1.5,483
+1063,College Apps & FAFSA Night,2024-03-09,Plano,College Readiness,0,93,54,39,55,38,23,4.4,3.0,427
+1012,Mentor Matchup Evening,2024-03-17,Garland,Mentorship Night,0,118,52,66,70,48,51,4.2,2.0,580
+1008,Neighborhood Cleanup Drive,2024-03-17,Plano,Community Service,1,99,47,52,48,51,20,5.0,1.5,548
+1058,Mentor Matchup Evening,2024-03-22,Dallas,Mentorship Night,1,65,38,27,33,32,16,4.7,2.0,455
+1062,STEM & Tech Exploration,2024-03-27,Garland,STEM Workshop,0,74,38,36,40,34,25,4.5,3.0,604
+1002,Mentor Matchup Evening,2024-03-30,Dallas,Mentorship Night,0,73,34,39,37,36,15,4.4,2.5,386
+1013,College Apps & FAFSA Night,2024-04-04,Dallas,College Readiness,1,118,53,65,47,71,33,4.9,1.5,657
+1010,College Apps & FAFSA Night,2024-04-13,Fort Worth,College Readiness,1,104,41,63,60,44,34,4.4,2.0,490
+1029,College Apps & FAFSA Night,2024-04-27,Arlington,College Readiness,0,81,41,40,39,42,30,4.1,2.5,378
+1027,Careers in Focus Panel,2024-05-04,Plano,Career Panel,0,82,31,51,48,34,31,4.0,2.5,391
+1050,STEM & Tech Exploration,2024-05-16,Dallas,STEM Workshop,0,53,24,29,30,23,15,4.8,2.0,553
+1078,Mentor Matchup Evening,2024-05-22,Plano,Mentorship Night,0,86,33,53,45,41,22,4.0,2.0,599
+1041,Careers in Focus Panel,2024-06-11,Arlington,Career Panel,1,66,35,31,37,29,25,3.6,1.5,621
+1044,Mentor Matchup Evening,2024-06-26,Irving,Mentorship Night,0,71,42,29,42,29,26,4.2,1.5,372
+1051,Careers in Focus Panel,2024-07-09,Plano,Career Panel,1,98,45,53,55,43,38,3.4,2.0,674
+1075,Mentor Matchup Evening,2024-07-10,Dallas,Mentorship Night,0,87,47,40,40,47,27,3.4,3.0,625
+1034,Neighborhood Cleanup Drive,2024-07-23,Dallas,Community Service,1,88,46,42,46,42,36,4.0,3.0,583
+1068,Neighborhood Cleanup Drive,2024-08-06,Dallas,Community Service,1,95,52,43,40,55,24,3.7,3.0,689
+1057,Careers in Focus Panel,2024-08-07,Dallas,Career Panel,1,103,48,55,53,50,39,5.0,3.0,696
+1006,Mentor Matchup Evening,2024-08-16,Irving,Mentorship Night,0,95,50,45,52,43,20,4.5,2.5,529
+1054,Careers in Focus Panel,2024-08-21,Plano,Career Panel,0,94,34,60,54,40,40,4.7,1.5,471
+1022,STEM & Tech Exploration,2024-08-24,Garland,STEM Workshop,0,76,33,43,43,33,21,4.5,3.0,289
+1042,Mentor Matchup Evening,2024-08-27,Fort Worth,Mentorship Night,0,86,51,35,35,51,29,4.6,3.0,365
+1000,College Apps & FAFSA Night,2024-08-27,Plano,College Readiness,1,95,34,61,54,41,33,4.1,3.0,472
+1074,College Apps & FAFSA Night,2024-09-25,Dallas,College Readiness,1,81,47,34,34,47,24,4.5,3.0,369
+1039,Mentor Matchup Evening,2024-09-29,Dallas,Mentorship Night,1,101,39,62,50,51,26,4.7,2.0,558
+1028,STEM & Tech Exploration,2024-10-07,Dallas,STEM Workshop,1,109,49,60,47,62,26,4.6,2.0,491
+1009,Youth Sports & Wellness Day,2024-10-31,Plano,Sports Day,0,82,41,41,41,41,20,4.2,2.5,522
+1019,Careers in Focus Panel,2024-11-06,Garland,Career Panel,0,65,23,42,32,33,15,4.8,2.5,361
+1059,College Apps & FAFSA Night,2024-11-08,Dallas,College Readiness,1,77,28,49,43,34,16,4.6,2.5,547
+1014,College Apps & FAFSA Night,2024-11-09,Dallas,College Readiness,1,86,45,41,40,46,30,4.6,2.0,676
+1038,STEM & Tech Exploration,2024-11-12,Irving,STEM Workshop,0,79,29,50,33,46,30,4.5,3.0,456
+1056,Careers in Focus Panel,2024-11-23,Dallas,Career Panel,0,56,23,33,26,30,11,4.2,1.5,262
+1061,Neighborhood Cleanup Drive,2024-12-05,Plano,Community Service,0,70,33,37,41,29,19,3.2,3.0,599
+1047,Neighborhood Cleanup Drive,2024-12-07,Garland,Community Service,1,91,48,43,50,41,26,3.8,1.5,452
+1026,Mentor Matchup Evening,2024-12-13,Arlington,Mentorship Night,0,68,32,36,37,31,17,3.9,1.5,595
+1035,Careers in Focus Panel,2024-12-16,Arlington,Career Panel,1,98,52,46,41,57,25,4.7,3.0,557
+1076,STEM & Tech Exploration,2024-12-27,Fort Worth,STEM Workshop,0,37,16,21,18,19,8,4.6,1.5,381
+1067,College Apps & FAFSA Night,2025-01-01,Plano,College Readiness,1,99,53,46,42,57,24,4.2,2.0,750
+1064,Neighborhood Cleanup Drive,2025-01-02,Dallas,Community Service,1,91,35,56,51,40,33,4.0,2.0,497
+1070,Careers in Focus Panel,2025-01-10,Arlington,Career Panel,0,117,67,50,63,54,27,4.4,3.0,374
+1065,Youth Sports & Wellness Day,2025-01-11,Irving,Sports Day,1,110,63,47,57,53,36,5.0,1.5,340
+1045,Mentor Matchup Evening,2025-01-20,Dallas,Mentorship Night,0,56,32,24,27,29,19,4.2,1.5,574
+1053,Mentor Matchup Evening,2025-01-20,Fort Worth,Mentorship Night,0,85,37,48,34,51,28,3.0,2.0,511
+1052,Mentor Matchup Evening,2025-02-09,Dallas,Mentorship Night,0,91,35,56,42,49,38,3.6,2.5,506
+1016,STEM & Tech Exploration,2025-02-16,Plano,STEM Workshop,0,70,40,30,40,30,18,3.9,3.0,244
+1021,Youth Sports & Wellness Day,2025-02-16,Fort Worth,Sports Day,0,69,32,37,35,34,27,3.2,2.0,420
+1020,Youth Sports & Wellness Day,2025-02-24,Dallas,Sports Day,0,68,40,28,32,36,28,3.7,2.5,217
+1037,Careers in Focus Panel,2025-03-09,Irving,Career Panel,0,82,30,52,42,40,27,3.9,1.5,479
+1024,Neighborhood Cleanup Drive,2025-03-22,Dallas,Community Service,0,94,53,41,54,40,30,4.4,1.5,308
+1069,Youth Sports & Wellness Day,2025-04-03,Fort Worth,Sports Day,1,135,58,77,60,75,41,4.6,2.0,349
+1001,College Apps & FAFSA Night,2025-04-07,Dallas,College Readiness,1,102,51,51,53,49,20,4.2,2.5,478
+1077,Mentor Matchup Evening,2025-04-27,Fort Worth,Mentorship Night,0,81,44,37,48,33,33,4.0,1.5,572
+1030,STEM & Tech Exploration,2025-04-30,Dallas,STEM Workshop,0,80,29,51,39,41,25,5.0,1.5,703
+1018,Youth Sports & Wellness Day,2025-05-14,Dallas,Sports Day,0,89,31,58,37,52,32,4.5,1.5,331
+1015,STEM & Tech Exploration,2025-05-25,Irving,STEM Workshop,1,92,51,41,42,50,23,4.6,3.0,602
+1040,College Apps & FAFSA Night,2025-06-04,Garland,College Readiness,1,87,47,40,44,43,26,4.1,2.0,443
+1060,Mentor Matchup Evening,2025-06-06,Dallas,Mentorship Night,1,101,49,52,46,55,39,4.6,2.0,606
+1049,College Apps & FAFSA Night,2025-06-06,Dallas,College Readiness,1,116,57,59,57,59,35,4.5,2.5,675
+1033,Youth Sports & Wellness Day,2025-06-09,Dallas,Sports Day,0,105,42,63,49,56,22,3.3,2.0,584
+1023,College Apps & FAFSA Night,2025-06-24,Dallas,College Readiness,0,55,28,27,25,30,14,3.6,3.0,308
+1007,Careers in Focus Panel,2025-06-28,Dallas,Career Panel,0,89,46,43,47,42,30,4.3,2.5,247
+1036,Careers in Focus Panel,2025-07-03,Plano,Career Panel,1,123,52,71,71,52,36,4.2,3.0,577
+1072,Careers in Focus Panel,2025-07-10,Arlington,Career Panel,0,82,45,37,32,50,23,3.9,2.5,576
+1066,Careers in Focus Panel,2025-07-29,Irving,Career Panel,1,84,49,35,44,40,23,4.3,3.0,734
+1011,Mentor Matchup Evening,2025-08-03,Arlington,Mentorship Night,0,69,30,39,31,38,16,3.4,1.5,803
+1073,Careers in Focus Panel,2025-08-13,Irving,Career Panel,1,95,47,48,38,57,40,4.4,3.0,346
+1005,Neighborhood Cleanup Drive,2025-08-16,Dallas,Community Service,1,81,38,43,47,34,33,4.3,3.0,727
+1048,Youth Sports & Wellness Day,2025-09-02,Dallas,Sports Day,1,72,27,45,38,34,23,4.8,2.0,467
+1079,College Apps & FAFSA Night,2025-09-08,Dallas,College Readiness,0,92,39,53,38,54,32,4.4,3.0,506
+1055,Careers in Focus Panel,2025-09-23,Garland,Career Panel,0,71,38,33,35,36,26,4.3,2.5,355
+1017,College Apps & FAFSA Night,2025-09-29,Arlington,College Readiness,1,102,40,62,46,56,38,4.3,2.0,542
+1043,Youth Sports & Wellness Day,2025-09-29,Dallas,Sports Day,1,82,47,35,48,34,17,3.8,1.5,501
